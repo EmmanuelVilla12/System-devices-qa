@@ -18,7 +18,7 @@ Una HU está **lista para diseñar sus pruebas** cuando cumple los cuatro puntos
 | HU-001 | Cumple | Cumple (7 CA) | Cumple (RNF-001, RNF-006, HU-028, HU-002) | Cumple: PA-01 a PA-07 en `1.1` | Lista | Respuesta del PO a las 7 preguntas |
 | HU-002 | Cumple | Cumple (6 CA) | Cumple (RNF-001, 002, 006, HU-028, HU-004, HU-005, HU-008) | Cumple: PA-01 a PA-06 en `1.1` | Lista | Respuesta del PO; PA-04 bloquea ACC-ING-010 |
 | HU-003 | Cumple | Cumple (4 CA) | Cumple (HU-002, HU-006, RNF-002, HU-004, HU-008) | Cumple: PA-01 a PA-04 en `1.1` | Lista | Cómo forzar caducidad e invalidar la sesión en ensayo |
-| HU-004 | Cumple | Cumple (6 CA según la ficha) | Cumple (HU-002, HU-006, RNF-001, 002, 007) | Pendiente: no hay `1.1` con sus preguntas | No lista | El responsable registra sus dudas; el equipo decide su inclusión en la siguiente iteración |
+| HU-004 | Cumple | Cumple (6 CA según la ficha) | Cumple (HU-002, HU-006, RNF-001, 002, 007) | No aplica en este Sprint | No seleccionada | Queda en el Product Backlog; se refina al planificar la siguiente iteración |
 | HU-005 | Cumple | Cumple (4 CA) | Cumple (HU-002, HU-008, RNF-002, HU-004) | Cumple: PA-01 a PA-07 en `1.1` | Lista | Respuesta del PO a las 7 preguntas |
 | HU-006 | Cumple | Cumple (4 CA) | Cumple (HU-002, HU-008, HU-028, RNF-002) | Cumple con observación: PA-01 a PA-04 registradas, pero algunas interpretaciones provisionales (20 minutos de inactividad, datos locales que no se conservan) no salen de la ficha | Lista | Respuesta del PO, sobre todo a PA-01 y PA-03 |
 | HU-009 | Cumple | Cumple (4 CA) | Cumple (HU-008) | Cumple: PA-01 y PA-02 en `1.1` | Lista | Direcciones de ensayo existentes e inexistentes |

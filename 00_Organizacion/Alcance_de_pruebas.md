@@ -10,18 +10,18 @@ Diseñar, para cada HU del módulo `ACC` asignada al Grupo 1, un banco de prueba
 
 | HU | Responsable | Banco | Estado |
 |---|---|---|---|
-| HU-001 Registrar una cuenta | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-001_Registrar_una_cuenta/) | Diseñada; en revisión del Grupo 5 |
-| HU-002 Iniciar sesión | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-002_Iniciar_sesion/) | Diseñada; en revisión del Grupo 5 |
-| HU-003 Conservar la sesión al recargar | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-003_Conservar_la_sesion_al_recargar/) | Diseñada; en revisión del Grupo 5 |
-| HU-005 Cerrar la sesión | Jhon Fredy Cardona | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-005_Cerrar_la_sesion/) | Diseñada; en revisión del Grupo 5 |
-| HU-006 Finalizar una sesión inválida | Emanuel Castaño Espinosa | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-006_Finalizar_una_sesion_invalida/) | Diseñada; en revisión del Grupo 5 |
-| HU-009 Informar una página inexistente | Sneider Jiménez | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-009_Informar_una_pagina_inexistente/) | Diseñada; en revisión del Grupo 5 |
+| HU-001 Registrar una cuenta | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-001_Registrar_una_cuenta/) | Diseñada y revisada por el Grupo 5 (*Approve*, sin observaciones). Hecho |
+| HU-002 Iniciar sesión | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-002_Iniciar_sesion/) | Diseñada y revisada por el Grupo 5 (*Approve*, sin observaciones). Hecho |
+| HU-003 Conservar la sesión al recargar | Emmanuel Villa Valencia | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-003_Conservar_la_sesion_al_recargar/) | Diseñada y revisada por el Grupo 5 (*Approve*, sin observaciones). Hecho |
+| HU-005 Cerrar la sesión | Jhon Fredy Cardona | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-005_Cerrar_la_sesion/) | Diseñada; sin revisión del Grupo 5 en la PR #13 |
+| HU-006 Finalizar una sesión inválida | Emanuel Castaño Espinosa | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-006_Finalizar_una_sesion_invalida/) | Diseñada y revisada por el Grupo 5 (*Approve*); faltan ajustes internos de la [DoD](DoD.md) |
+| HU-009 Informar una página inexistente | Sneider Jiménez | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-009_Informar_una_pagina_inexistente/) | Diseñada; sin revisión del Grupo 5 en la PR #12 |
 
 ## HU fuera del alcance de este Sprint
 
 | HU | Responsable | Decisión | Causa |
 |---|---|---|---|
-| HU-004 Consultar el perfil | Maicol Andrés Ospina | Queda en el Product Backlog para la siguiente iteración. No se marca como hecha. | No hay rama, PR ni carpeta en el remoto. Por la regla de carga, lo que no se termina dentro de la capacidad del Sprint vuelve al Product Backlog (ver [Sprint Backlog](../Sprint_1/Sprint_Backlog_QA.md)). Se mantiene su issue [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) y su [estimación](../Sprint_1/Estimacion_QA_HU-004.md). |
+| HU-004 Consultar el perfil | Maicol Andrés Ospina | No se diseña en el Sprint 1: queda en el Product Backlog. No se marca como hecha. | Decisión del equipo (03/12/2026): HU-004 no se diseña en el Sprint 1 y queda en el Product Backlog; la PR #15 no se integra. Se mantienen su issue [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) y su [estimación](../Sprint_1/Estimacion_QA_HU-004.md). Las HU que la usan como apoyo la citan como precondición. |
 
 Las HU de los otros grupos no son parte de este alcance.
 
@@ -32,8 +32,8 @@ Las HU de los otros grupos no son parte de este alcance.
 | Organización del equipo (ficha, asignación, riesgos, tipos de prueba, alcance, DoR, DoD) | [`00_Organizacion/`](./) |
 | Refinamiento, estimaciones, capacidad y Sprint Backlog | [`Sprint_1/`](../Sprint_1/) |
 | Banco de pruebas por HU: preparación, implementación, y ejecución y evaluación en «No ejecutado» | [`01_Acceso_y_sesion/`](../01_Acceso_y_sesion/) |
-| Revisión por pares recibida | `2.7_Revision_por_pares.md` de cada HU y comentarios en las PR #8 a #13 |
-| Revisión por pares hecha al Grupo 2 | Comentarios en las PR del [repositorio del Grupo 2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2) |
+| Revisión por pares recibida | `2.7_Revision_por_pares.md` de cada HU y revisiones en las PR #8 a #13 y #15 |
+| Revisión por pares hecha al Grupo 2 | Revisiones en las PR #14, #15, #19, #20, #24 y #25 del [repositorio del Grupo 2](https://github.com/JuanEstebanLT/device-systems-ev05-grupo2) (6 de 6 aprobadas) |
 | Tablero | [GitHub Project](https://github.com/users/EmmanuelVilla12/projects/4) e issues #1 a #7 |
 
 ## Lo que no se hace en esta evidencia

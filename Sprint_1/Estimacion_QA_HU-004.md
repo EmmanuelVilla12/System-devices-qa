@@ -7,9 +7,9 @@
 | Campo | Valor |
 |---|---|
 | HU | HU-004 Consultar el perfil |
-| Responsable | Maicol Andrés Ospina (@MaicollR33) |
+| Responsable | Maicol Andrés Ospina (@MaicolIR33) |
 | Issue | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) |
-| Banco | Sin carpeta ni PR (no diseñada) |
+| Banco | No se diseña en el Sprint 1 (queda en el Product Backlog) |
 
 ## Tamaño usado para estimar
 
@@ -37,4 +37,4 @@
 
 Cada tarea se redondea al cuarto de hora más cercano.
 
-HU-004 se estima igual que las demás para que el equipo conozca su tamaño, aunque no esté diseñada. No se marca como hecha y queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)).
+HU-004 se estimó igual que las demás para que el equipo conociera su tamaño antes de tener banco. No se marca como hecha y queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)).

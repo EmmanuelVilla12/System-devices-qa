@@ -42,4 +42,6 @@ Las estimaciones por HU están en `Estimacion_QA_HU-NNN.md` ([001](Estimacion_QA
 
 - La carga estimada (40,25 h) supera la capacidad neta (22,5 h). Según la regla de carga de la guía, lo que no se termina dentro de la capacidad queda en el Product Backlog para otra iteración: **HU-004** queda ahí, porque no se diseñó.
 - Emmanuel tenía asignadas tres HU y la organización del repositorio. Sus bancos están terminados y fusionados en `main`, así que ese trabajo pasó de sus 5 horas fuera de clase. Para la siguiente iteración: asignar una HU por integrante y repartir la organización.
-- Las tareas de revisión y corrección (T7 y T8 de cada estimación) siguen pendientes mientras el Grupo 5 no revise.
+- El Grupo 5 revisó el 03/12/2026 sin dejar observaciones: las correcciones T8 de HU-001, 002 y 003 (1,75 h) no se necesitaron. HU-005 y HU-009 siguen sin revisión del Grupo 5 en su PR.
+- La reserva de revisión al Grupo 2 se usó: las 6 PR se revisaron, pero no de forma pareja (Emmanuel hizo 3, Maicol ninguna).
+- HU-004 no se diseña en el Sprint 1: queda en el Product Backlog con su estimación de 5,5 h.

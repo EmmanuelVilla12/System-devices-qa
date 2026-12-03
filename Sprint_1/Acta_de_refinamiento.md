@@ -9,7 +9,7 @@
 | Fecha de la sesión con el PO | Por confirmar (registro preparado el 02/12/2026) |
 | Product Owner | Carlos Enrique Navia Torres |
 | Asistentes | Por confirmar |
-| HU refinadas | HU-001, 002, 003, 005, 006 y 009 (HU-004 sin análisis; ver la nota final) |
+| HU refinadas | HU-001, 002, 003, 005, 006 y 009 (HU-004 no se diseña en este Sprint; ver la nota final) |
 
 ## Objetivo de diseño acordado
 
@@ -89,7 +89,7 @@ Se llevan al PO como una sola pregunta; la respuesta se aplica a todas las HU de
 
 | Tema | Preguntas | HU que lo necesitan |
 |---|---|---|
-| Cómo forzar la caducidad de la sesión en ensayo | PA-HU003-01, PA-HU006-01 | HU-003, HU-006 y HU-004 (sin análisis) |
+| Cómo forzar la caducidad de la sesión en ensayo | PA-HU003-01, PA-HU006-01 | HU-003, HU-006 y HU-004 |
 | Cómo invalidar una sesión en ensayo | PA-HU003-02 | HU-003; también la necesitan ACC-INV-002 (HU-006) y HU-004 |
 | Qué pantalla o función está restringida a un rol distinto de usuario | PA-HU002-04, PA-HU003-04 | HU-002, HU-003; también la usan ACC-INV-004 (HU-006) y ACC-PNE-004 (HU-009) |
 | Acceso de solo lectura a la base y a los registros de ensayo | PA-HU001-05, PA-HU002-05 | HU-001, HU-002; también lo usan ACC-PNE-005 (HU-009), HU-006 (RNF-002) y HU-004 |
@@ -108,4 +108,4 @@ Se llevan al PO como una sola pregunta; la respuesta se aplica a todas las HU de
 
 ## Nota sobre HU-004
 
-HU-004 Consultar el perfil (responsable: Maicol Andrés Ospina) no tiene `1.1_Analisis_de_la_HU.md`, rama ni PR, por lo que no tiene preguntas registradas en esta acta. Queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)). Varias HU la usan como apoyo (Perfil como pantalla protegida y para leer la caducidad), así que las preguntas de caducidad, invalidación y lectura de la base también la afectan.
+HU-004 Consultar el perfil (responsable: Maicol Andrés Ospina) no se diseña en el Sprint 1 y queda en el Product Backlog, por decisión del equipo del 03/12/2026; la PR #15 no se integra. Sus preguntas se registrarán al refinarla en la siguiente iteración. Varias HU la usan como apoyo (Perfil como pantalla protegida y para leer la caducidad), así que las preguntas de caducidad, invalidación y lectura de la base también la afectan.
