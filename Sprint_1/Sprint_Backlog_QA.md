@@ -50,8 +50,8 @@ Las tareas de cada HU todavía no tienen issue propia; se enlazan a la issue de 
 
 | ID | HU | Tarea | Responsable | Estimación (h) | Estado | Issue | Causa |
 |---|---|---|---|---:|---|---|---|
-| PB-01 | HU-004 | Diseño del banco (T1–T6) | Maicol Andrés Ospina | 4,5 | En revisión ([PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15) abierta) | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Entregado el 03/12/2026, después de la planificación: 6 CA · 10 escenarios · 10 casos · 10 scripts |
-| PB-02 | HU-004 | Atender revisión y corregir (T7–T8) | Maicol Andrés Ospina | 1 | Pendiente: el Grupo 5 comentó «Todo melo» sin *Approve*; falta aprobación y fusión | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Depende de PB-01 |
+| PB-01 | HU-004 | Diseño del banco (T1–T6) | Maicol Andrés Ospina | 4,5 | Pendiente (Product Backlog) | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Decisión del equipo (03/12/2026): HU-004 no se diseña en el Sprint 1 y queda en el Product Backlog; la PR #15 no se integra. |
+| PB-02 | HU-004 | Atender revisión y corregir (T7–T8) | Maicol Andrés Ospina | 1 | Pendiente (Product Backlog) | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Depende de PB-01 |
 
 ## Carga frente a capacidad
 
@@ -62,7 +62,7 @@ Las tareas de cada HU todavía no tienen issue propia; se enlazan a la issue de 
 | Estimación de las tareas del Sprint (SB-01 a SB-20) | 37,75 |
 | Estimación que vuelve al Product Backlog (HU-004) | 5,5 |
 
-El Sprint supera la capacidad neta por la concentración de tres HU en un integrante (ver [Capacidad QA](Capacidad_QA.md)). Por la regla de carga, HU-004, que no se terminó dentro del Sprint, queda en el Product Backlog y no se marca como hecha; su banco ya está en la PR #15 para la siguiente iteración.
+El Sprint supera la capacidad neta por la concentración de tres HU en un integrante (ver [Capacidad QA](Capacidad_QA.md)). Por la regla de carga, HU-004, que no se terminó dentro del Sprint, queda en el Product Backlog y no se marca como hecha; se diseñará en otra iteración.
 
 ## Avance al 03/12/2026
 

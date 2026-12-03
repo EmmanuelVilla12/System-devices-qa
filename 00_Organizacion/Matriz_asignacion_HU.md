@@ -9,7 +9,7 @@ Módulo de origen de todas las HU: `ACC` · Acceso y sesión. Los revisores del 
 | HU-001 Registrar una cuenta | `REG` | Emmanuel Villa Valencia (@EmmanuelVilla12) | Revisor 1 · @andresfelipealvarezrr-ship-it | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-001_Registrar_una_cuenta/) | `qa/hu-001` | [#8](https://github.com/EmmanuelVilla12/System-devices-qa/pull/8) | [#1](https://github.com/EmmanuelVilla12/System-devices-qa/issues/1) | Revisada: *Approve* 03/12/2026, sin observaciones |
 | HU-002 Iniciar sesión | `ING` | Emmanuel Villa Valencia (@EmmanuelVilla12) | Revisor 2 · @andresfelipealvarezrr-ship-it | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-002_Iniciar_sesion/) | `qa/hu-002` | [#9](https://github.com/EmmanuelVilla12/System-devices-qa/pull/9) | [#2](https://github.com/EmmanuelVilla12/System-devices-qa/issues/2) | Revisada: *Approve* 03/12/2026, sin observaciones |
 | HU-003 Conservar la sesión al recargar | `REC` | Emmanuel Villa Valencia (@EmmanuelVilla12) | Revisor 3 · @miguel-montalvo1991 | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-003_Conservar_la_sesion_al_recargar/) | `qa/hu-003` | [#10](https://github.com/EmmanuelVilla12/System-devices-qa/pull/10) | [#3](https://github.com/EmmanuelVilla12/System-devices-qa/issues/3) | Revisada: *Approve* 03/12/2026, sin observaciones |
-| HU-004 Consultar el perfil | `PER` | Maicol Andrés Ospina (@MaicolIR33) | @andresfelipealvarezrr-ship-it (comentario «Todo melo», sin *Approve*) | [Carpeta en la rama](https://github.com/EmmanuelVilla12/System-devices-qa/tree/qa/hu-004/01_Acceso_y_sesion/Proceso_Pruebas_HU-004_Consultar_el_perfil) | `qa/hu-004` | [#15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15) | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | PR abierta desde el 03/12/2026: falta 1 aprobación y la fusión en `main` |
+| HU-004 Consultar el perfil | `PER` | Maicol Andrés Ospina (@MaicolIR33) | Sin revisor (no se diseña) | Sin carpeta en `main` | — | Sin integrar | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | No se diseña en el Sprint 1; queda en el Product Backlog |
 | HU-005 Cerrar la sesión | `CIE` | Jhon Fredy Cardona (@jhoncardona-dev) | Revisor 3 (sin revisión en la PR) | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-005_Cerrar_la_sesion/) | `qa/hu-005` | [#13](https://github.com/EmmanuelVilla12/System-devices-qa/pull/13) | [#5](https://github.com/EmmanuelVilla12/System-devices-qa/issues/5) | Fusionada en `main`; sin revisión del Grupo 5 registrada |
 | HU-006 Finalizar una sesión inválida | `INV` | Emanuel Castaño Espinosa (@emanuelcastanoespinoza-creator) | Revisor 4 · @sebas-gonzalez21 | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-006_Finalizar_una_sesion_invalida/) | `qa/hu-006` | [#11](https://github.com/EmmanuelVilla12/System-devices-qa/pull/11) | [#6](https://github.com/EmmanuelVilla12/System-devices-qa/issues/6) | Revisada: *Approve* 03/12/2026, sin observaciones |
 | HU-009 Informar una página inexistente | `PNE` | Sneider Jiménez (@esneiderj159-ai) | Revisor 4 (sin revisión en la PR) | [Carpeta](../01_Acceso_y_sesion/Proceso_Pruebas_HU-009_Informar_una_pagina_inexistente/) | `qa/hu-009` | [#12](https://github.com/EmmanuelVilla12/System-devices-qa/pull/12) | [#7](https://github.com/EmmanuelVilla12/System-devices-qa/issues/7) | Fusionada en `main`; sin revisión del Grupo 5 registrada |
@@ -26,7 +26,6 @@ Las PR #8 a #13 se fusionaron antes de la revisión del Grupo 5, que la dejó so
 | Revisor 3 | HU-005 | [#13](https://github.com/EmmanuelVilla12/System-devices-qa/pull/13) | Nadie del Grupo 5 | Sin revisión registrada (solo la aprobación interna de @EmmanuelVilla12) |
 | Revisor 4 | HU-006 | [#11](https://github.com/EmmanuelVilla12/System-devices-qa/pull/11) | @sebas-gonzalez21 | Comentario y *Approve* 03/12/2026 |
 | Revisor 4 | HU-009 | [#12](https://github.com/EmmanuelVilla12/System-devices-qa/pull/12) | Nadie del Grupo 5 | Sin revisión registrada (solo la aprobación interna de @EmmanuelVilla12) |
-| — | HU-004 | [#15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15) | @andresfelipealvarezrr-ship-it | Comentario «Todo melo» 03/12/2026, sin *Approve* |
 
 Los revisores 1 y 2 resultaron ser la misma persona. Ningún revisor dejó observaciones sobre archivos concretos.
 
@@ -38,7 +37,7 @@ Los revisores 1 y 2 resultaron ser la misma persona. Ningún revisor dejó obser
 | HU con una fila en esta matriz | 7; ninguna falta |
 | HU repetidas | 0; cada código aparece una sola vez |
 | HU con responsable | 7 de 7 |
-| HU con revisión del Grupo 5 en su PR | 5 de 7: aprobadas HU-001, 002, 003 y 006; comentada HU-004. Faltan HU-005 y HU-009 |
-| Responsable distinto del revisor | Sí en las 5 HU revisadas: los revisores son del Grupo 5 |
+| HU con revisión del Grupo 5 en su PR | 4 de 6 HU del Sprint: aprobadas HU-001, 002, 003 y 006. Faltan HU-005 y HU-009 |
+| Responsable distinto del revisor | Sí en las 4 HU revisadas: los revisores son del Grupo 5 |
 | HU con issue | 7 de 7 (#1 a #7) |
-| HU con carpeta y PR | 7 de 7: seis en `main` y HU-004 en la PR #15, abierta |
+| HU con carpeta y PR | 6 de 7 en `main`; HU-004 no se diseña en este Sprint |

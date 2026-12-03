@@ -12,7 +12,7 @@
 | Asistentes del equipo | Por registrar |
 | Quién registra | Emanuel Castaño Espinosa |
 | Material presentado | Presentación *Sprint Review · Diseño de pruebas · Grupo 1* · [Recorrido](Recorrido_de_casos.md) · [Resumen de cobertura](Resumen_de_cobertura.md) |
-| Cobertura de diseño al 03/12/2026 | 35 CA de 7 HU · 72 casos y 72 scripts · 100 filas de datos ficticios · 0 ejecuciones |
+| Cobertura de diseño al 03/12/2026 | 29 CA de 7 HU · 62 casos y 62 scripts · 90 filas de datos ficticios · 0 ejecuciones |
 
 ## Observaciones y acuerdos
 

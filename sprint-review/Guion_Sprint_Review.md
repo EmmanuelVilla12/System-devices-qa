@@ -17,7 +17,7 @@ Emanuel Castaño registra los acuerdos durante la reunión en el [Acta de Sprint
 
 ## Ajustes respecto a la presentación
 
-- La presentación dice que HU-004 no tiene banco; desde el 03/12/2026 está en la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15), sin fusionar. Si Maicol asiste, puede mostrar su cobertura.
+- HU-004 no se diseña en este Sprint: queda en el Product Backlog, como dice la presentación.
 - La presentación dice que la revisión del Grupo 5 está pendiente. Estado real: *Approve* sin observaciones en HU-001, 002, 003 y 006; HU-005 y HU-009 sin revisión en su PR.
 
 ## Preguntas al cliente

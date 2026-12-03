@@ -17,9 +17,9 @@
 | HU-001 | Registrar una cuenta | `ACC` · Acceso y sesión | [#1](https://github.com/EmmanuelVilla12/System-devices-qa/issues/1) | Emmanuel Villa Valencia | @andresfelipealvarezrr-ship-it | 7 |
 | HU-002 | Iniciar sesión | `ACC` · Acceso y sesión | [#2](https://github.com/EmmanuelVilla12/System-devices-qa/issues/2) | Emmanuel Villa Valencia | @andresfelipealvarezrr-ship-it | 6 |
 | HU-003 | Conservar la sesión al recargar | `ACC` · Acceso y sesión | [#3](https://github.com/EmmanuelVilla12/System-devices-qa/issues/3) | Emmanuel Villa Valencia | @miguel-montalvo1991 | 4 |
-| HU-004 | Consultar el perfil | `ACC` · Acceso y sesión | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Maicol Andrés Ospina | @andresfelipealvarezrr-ship-it | 6 |
 | HU-005 | Cerrar la sesión | `ACC` · Acceso y sesión | [#5](https://github.com/EmmanuelVilla12/System-devices-qa/issues/5) | Jhon Fredy Cardona | Sin revisión en la PR | 4 |
 | HU-006 | Finalizar una sesión inválida | `ACC` · Acceso y sesión | [#6](https://github.com/EmmanuelVilla12/System-devices-qa/issues/6) | Emanuel Castaño Espinosa | @sebas-gonzalez21 | 4 |
 | HU-009 | Informar una página inexistente | `ACC` · Acceso y sesión | [#7](https://github.com/EmmanuelVilla12/System-devices-qa/issues/7) | Sneider Jiménez | Sin revisión en la PR | 4 |
+| HU-004 | Consultar el perfil | `ACC` · Acceso y sesión | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) | Maicol Andrés Ospina | No se diseña en el Sprint 1 | 6 |
 
 Las fichas no se copian al repositorio; cada `1.1_Analisis_de_la_HU.md` resume la ficha de su HU.

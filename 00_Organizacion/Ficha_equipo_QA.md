@@ -18,7 +18,7 @@
 | Integrante | GitHub | Papel en el diseño | Papel en la revisión |
 |---|---|---|---|
 | Emmanuel Villa Valencia | [@EmmanuelVilla12](https://github.com/EmmanuelVilla12) | Responsable de HU-001, HU-002 y HU-003. Dueño del repositorio: integra ramas, organiza el tablero y mantiene `00_Organizacion/` y `Sprint_1/`. | Revisó HU-007, HU-008 y HU-025 del Grupo 2 (*Request changes* y luego *Approve*). Registra en `2.7` la revisión del Grupo 5 a HU-001, 002 y 003. |
-| Maicol Andrés Ospina | [@MaicolIR33](https://github.com/MaicolIR33) | Responsable de HU-004 (banco entregado el 03/12/2026 en la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15), sin fusionar). | No registró revisión en las PR del Grupo 2. |
+| Maicol Andrés Ospina | [@MaicolIR33](https://github.com/MaicolIR33) | Responsable de HU-004, que no se diseña en el Sprint 1 (queda en el Product Backlog). | No registró revisión en las PR del Grupo 2. |
 | Jhon Fredy Cardona | [@jhoncardona-dev](https://github.com/jhoncardona-dev) | Responsable de HU-005. | Revisó HU-026 del Grupo 2 (*Approve*). Aprobó la PR #14 de organización. Pide al Grupo 5 la revisión de HU-005. |
 | Emanuel Castaño Espinosa | [@emanuelcastanoespinoza-creator](https://github.com/emanuelcastanoespinoza-creator) | Responsable de HU-006. | Revisó HU-029 del Grupo 2 (*Request changes* y luego *Approve*). Registra en `2.7` la aprobación del Grupo 5 a HU-006. |
 | Sneider Jiménez | [@esneiderj159-ai](https://github.com/esneiderj159-ai) | Responsable de HU-009. | Revisó HU-027 del Grupo 2 (comentario y luego *Approve*). Pide al Grupo 5 la revisión de HU-009. |

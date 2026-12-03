@@ -9,11 +9,10 @@ Control de los bancos al 03/12/2026. Es una revisión de documentos, no una ejec
 | HU-001 | 7 | 21 | 21 | 37 | `main` |
 | HU-002 | 6 | 13 | 13 | 22 | `main` |
 | HU-003 | 4 | 8 | 8 | 9 | `main` |
-| HU-004 | 6 | 10 | 10 | 10 | `qa/hu-004` (PR #15) |
 | HU-005 | 4 | 8 | 8 | 8 | `main` |
 | HU-006 | 4 | 5 | 5 | 5 | `main` |
 | HU-009 | 4 | 7 | 7 | 9 | `main` |
-| **Total** | **35** | **72** | **72** | **100** | |
+| **Total** | **29** | **62** | **62** | **90** | |
 
 ## Comprobaciones
 
@@ -34,4 +33,4 @@ Control de los bancos al 03/12/2026. Es una revisión de documentos, no una ejec
 | HU-006 | Enlaces a `00_Flujo_metodológico.md` con tilde y rutas `../../` mal armadas | Emanuel Castaño | Abierto |
 | HU-006 | Texto «Inicie sesión nuevamente» que la ficha no define | Emanuel Castaño | Abierto |
 | HU-009 | `D-003B` y `D-005B` no aparecen en los datos de entrada de ACC-PNE-002 y 004 | Sneider Jiménez | Abierto |
-| Todas | 10 CA sin riesgo propio en el mapa | Emmanuel Villa | Abierto |
+| Todas | 8 CA sin riesgo propio en el mapa | Emmanuel Villa | Abierto |

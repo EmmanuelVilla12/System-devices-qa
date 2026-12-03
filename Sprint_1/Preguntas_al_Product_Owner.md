@@ -13,7 +13,7 @@ Agenda para la sesión con el instructor en el rol de Product Owner. Agrupa las 
 | P-05 | Media | Direcciones y pantallas de referencia en ensayo («inicio», Perfil, páginas existentes e inexistentes) | PA-HU002-02, PA-HU005-01, PA-HU009-02 | HU-002, HU-005, HU-009 | Pendiente |
 | P-06 | Media | Si las solicitudes rechazadas cuentan para los límites por minuto | PA-HU001-01, PA-HU002-01 | HU-001, HU-002 | Pendiente |
 | P-07 | Media | Si el correo distingue mayúsculas y minúsculas | PA-HU001-03, PA-HU002-06 | HU-001, HU-002 | Pendiente |
-| P-08 | Media | Zona horaria y formato de la fecha de caducidad en el perfil | PA-02 y PA-03 de HU-004 (PR #15) | HU-004 | Pendiente |
-| P-09 | Baja | Prefijo oficial de HU-004: `PER` o el `ACC-FUN-004` de la issue #4 | PA-07 de HU-004 (PR #15) | HU-004 | Pendiente |
+
+HU-004 no se diseña en este Sprint; sus preguntas propias se registrarán al refinarla.
 
 Las preguntas propias de una sola HU se tratan después de la agenda, en el orden del acta.

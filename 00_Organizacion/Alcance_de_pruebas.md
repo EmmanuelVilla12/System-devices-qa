@@ -21,7 +21,7 @@ Diseñar, para cada HU del módulo `ACC` asignada al Grupo 1, un banco de prueba
 
 | HU | Responsable | Decisión | Causa |
 |---|---|---|---|
-| HU-004 Consultar el perfil | Maicol Andrés Ospina | Sigue en el Product Backlog del Sprint 1. No se marca como hecha. | El banco no estaba al cierre de la planificación. Se entregó el 03/12/2026 en la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15) (6 CA · 10 escenarios · 10 casos · 10 scripts), que sigue abierta: tiene un comentario del Grupo 5 sin aprobación y no está en `main`. Se mantiene su issue [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) y su [estimación](../Sprint_1/Estimacion_QA_HU-004.md). |
+| HU-004 Consultar el perfil | Maicol Andrés Ospina | No se diseña en el Sprint 1: queda en el Product Backlog. No se marca como hecha. | Decisión del equipo (03/12/2026): HU-004 no se diseña en el Sprint 1 y queda en el Product Backlog; la PR #15 no se integra. Se mantienen su issue [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) y su [estimación](../Sprint_1/Estimacion_QA_HU-004.md). Las HU que la usan como apoyo la citan como precondición. |
 
 Las HU de los otros grupos no son parte de este alcance.
 

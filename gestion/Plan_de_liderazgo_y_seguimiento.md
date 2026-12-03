@@ -21,7 +21,7 @@ Diseñar y dejar revisado por un grupo ajeno el banco de pruebas de las HU del m
 | ID | Riesgo o impedimento | Impacto | Tratamiento | Responsable | Estado |
 |---|---|---|---|---|---|
 | G-R01 | HU-005 y HU-009 sin revisión del Grupo 5 | No cumplen la DoD | Pedir la revisión al Grupo 5 en las PR #12 y #13 | Jhon Fredy y Sneider | Abierto |
-| G-R02 | HU-004 sin aprobación ni fusión | Banco fuera de `main` | Conseguir *Approve* en la PR #15 y fusionar | Maicol | Abierto |
+| G-R02 | HU-004 no se diseña en el Sprint 1 | HU-002, 003 y 005 la usan como apoyo sin banco propio | Citarla como precondición y planificarla en la siguiente iteración | Equipo | Abierto |
 | G-R03 | Ajustes internos en HU-005, 006 y 009 | No cumplen la DoD | Corregir en su rama | Responsable de cada HU | Abierto |
 | G-R04 | Project privado y sin issues de tarea | El instructor no puede abrirlo | Hacerlo visible y crear las tareas | Emmanuel | Abierto |
 | G-R05 | Respuestas del PO pendientes | Casos que quedarían «Bloqueado» | Llevar la [agenda](../Sprint_1/Preguntas_al_Product_Owner.md) al PO | Equipo | Abierto |
