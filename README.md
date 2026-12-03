@@ -11,7 +11,13 @@ Contener el diseño de pruebas de las 7 historias de usuario del Grupo 1 (módul
 | Recurso | Enlace |
 |---|---|
 | Organización del equipo | [`00_Organizacion/`](00_Organizacion/) · [Ficha del equipo](00_Organizacion/Ficha_equipo_QA.md) · [Matriz de asignación](00_Organizacion/Matriz_asignacion_HU.md) · [Mapa de riesgos](00_Organizacion/Mapa_de_riesgos.md) · [Tipos de prueba](00_Organizacion/Matriz_tipos_de_prueba.md) · [Alcance](00_Organizacion/Alcance_de_pruebas.md) · [DoR](00_Organizacion/DoR.md) · [DoD](00_Organizacion/DoD.md) |
-| Sprint 1 | [`Sprint_1/`](Sprint_1/) · [Acta de refinamiento](Sprint_1/Acta_de_refinamiento.md) · [Capacidad](Sprint_1/Capacidad_QA.md) · [Sprint Backlog](Sprint_1/Sprint_Backlog_QA.md) |
+| Sprint 1 | [`Sprint_1/`](Sprint_1/) · [Acta de refinamiento](Sprint_1/Acta_de_refinamiento.md) · [Preguntas al Product Owner](Sprint_1/Preguntas_al_Product_Owner.md) · [Capacidad](Sprint_1/Capacidad_QA.md) · [Sprint Backlog](Sprint_1/Sprint_Backlog_QA.md) |
+| Seguimiento | [Seguimiento EV05](00_Organizacion/Seguimiento_EV05.md) |
+| Sprint Review | [`sprint-review/`](sprint-review/) · [Resumen de cobertura](sprint-review/Resumen_de_cobertura.md) · [Matriz general de trazabilidad](sprint-review/Matriz_general_de_trazabilidad.md) ([CSV](sprint-review/Matriz_general_de_trazabilidad.csv)) · [Recorrido de casos](sprint-review/Recorrido_de_casos.md) · [Guion](sprint-review/Guion_Sprint_Review.md) · [Acta](sprint-review/Acta_de_Sprint_Review.md) · [Retrospectiva](sprint-review/Retrospectiva_Sprint_1.md) · [Lista de verificación](sprint-review/Lista_de_verificacion.md) |
+| Gestión | [`gestion/`](gestion/) · [Plan de liderazgo y seguimiento](gestion/Plan_de_liderazgo_y_seguimiento.md) · [Registro de acuerdos e impedimentos](gestion/Registro_de_acuerdos_e_impedimentos.md) · [Informe QA EV05](gestion/Informe_QA_EV05.md) |
+| Documentación | [`documentacion/`](documentacion/) · [Índice de entrega EV05](documentacion/Indice_entrega_EV05.md) |
+| Módulo | [`01_Acceso_y_sesion/`](01_Acceso_y_sesion/README.md) |
+| Contribución | [Guía de contribución](CONTRIBUTING.md) |
 | GitHub Project | [Project del Grupo 1](https://github.com/users/EmmanuelVilla12/projects/4) |
 | Issues | [Issues del repositorio](https://github.com/EmmanuelVilla12/System-devices-qa/issues) |
 | Pull requests | [Pull requests](https://github.com/EmmanuelVilla12/System-devices-qa/pulls) |
