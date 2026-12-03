@@ -9,7 +9,7 @@
 | Fecha de la sesión con el PO | Por confirmar (registro preparado el 02/12/2026) |
 | Product Owner | Carlos Enrique Navia Torres |
 | Asistentes | Por confirmar |
-| HU refinadas | HU-001, 002, 003, 005, 006 y 009 (HU-004 sin análisis; ver la nota final) |
+| HU refinadas | HU-001, 002, 003, 005, 006 y 009; HU-004 desde su `1.1` de la PR #15 (ver la nota final) |
 
 ## Objetivo de diseño acordado
 
@@ -53,6 +53,20 @@ Cada banco numera sus preguntas desde `PA-01` en su `1.1_Analisis_de_la_HU.md`. 
 | PA-HU003-03 | — (no se prueba) | ¿La recarga de una pantalla pública con sesión caducada también cierra la sesión? | No se prueba: el CA habla solo de pantallas que exigen identificación. | Pendiente |
 | PA-HU003-04 | CA-HU-003-02 | ¿Qué función existente está restringida a un rol distinto de usuario? | Sin respuesta, ACC-REC-003 queda Bloqueado. | Pendiente |
 
+### HU-004 Consultar el perfil
+
+Preguntas tomadas del `1.1_Analisis_de_la_HU.md` de la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15), aún sin fusionar. La columna de CA indica los casos afectados, como los lista ese análisis.
+
+| ID | CA afectado | Pregunta | Interpretación provisional (no es requisito) | Respuesta del PO |
+|---|---|---|---|---|
+| PA-HU004-01 | ACC-PER-001, 004, 005, 008–010 | ¿Qué campos forman exactamente los «datos de la cuenta» del perfil? | Comprobar los campos efectivamente definidos para cuenta, sin exigir campos no enumerados. | Pendiente |
+| PA-HU004-02 | ACC-PER-002, 003, 010 | ¿Cómo se determina la zona horaria local de la persona y qué control permite fijarla en ensayo? | Configurar UTC−05:00 y UTC+03:00 en el cliente y comparar el instante, no una etiqueta regional. | Pendiente |
+| PA-HU004-03 | ACC-PER-002, 003, 010 | ¿Qué formato exacto debe usar la fecha y hora en español? | Verificar presentación en español y conversión del instante, sin exigir un patrón concreto. | Pendiente |
+| PA-HU004-04 | ACC-PER-008 | ¿Qué texto o forma observable constituye «se comunica el error» ante un fallo de consulta? | Verificar que se informa un error visible, sin fijar texto, código ni pantalla. | Pendiente |
+| PA-HU004-05 | ACC-PER-004, 008 | ¿Qué mecanismo de ensayo se autoriza para provocar un fallo de consulta y observar la respuesta? | Usar instrumentación de ensayo aprobada que falle solo la consulta; no asumir dirección ni código. | Pendiente |
+| PA-HU004-06 | ACC-PER-009, 010 | ¿Qué referencias de legibilidad y accesibilidad concretan RNF-004 y RNF-005? | Lectura a simple vista en computador y teléfono, y uso con teclado, sin métricas no escritas. | Pendiente |
+| PA-HU004-07 | Todos los identificadores | La issue #4 indica `ACC-FUN-004`, mientras la ficha y la convención del equipo usan `PER` (`ACC-PER-NNN`). ¿Se conserva `PER`? | Se mantiene `ACC-PER-NNN` hasta la confirmación. | Pendiente |
+
 ### HU-005 Cerrar la sesión
 
 | ID | CA afectado | Pregunta | Interpretación provisional (no es requisito) | Respuesta del PO |
@@ -81,7 +95,7 @@ Cada banco numera sus preguntas desde `PA-01` en su `1.1_Analisis_de_la_HU.md`. 
 | PA-HU009-01 | CA-HU-009-01, CA-HU-009-02 | ¿Cuál es el texto completo y definitivo que acompaña el mensaje «Página no encontrada»? | Se comprueba solo el mensaje que nombra la HU, sin exigir contenido adicional. | Pendiente |
 | PA-HU009-02 | CA-HU-009-01 a 04 | ¿Qué direcciones concretas se usan para validar páginas existentes e inexistentes? | Direcciones de prueba ficticias, verificadas antes en el ambiente disponible. | Pendiente |
 
-**Total:** 30 preguntas (HU-001: 7 · HU-002: 6 · HU-003: 4 · HU-005: 7 · HU-006: 4 · HU-009: 2). Todas con respuesta del PO **Pendiente**.
+**Total:** 37 preguntas (HU-001: 7 · HU-002: 6 · HU-003: 4 · HU-004: 7 · HU-005: 7 · HU-006: 4 · HU-009: 2). Todas con respuesta del PO **Pendiente**.
 
 ## Preguntas repetidas entre HU
 
@@ -89,7 +103,7 @@ Se llevan al PO como una sola pregunta; la respuesta se aplica a todas las HU de
 
 | Tema | Preguntas | HU que lo necesitan |
 |---|---|---|
-| Cómo forzar la caducidad de la sesión en ensayo | PA-HU003-01, PA-HU006-01 | HU-003, HU-006 y HU-004 (sin análisis) |
+| Cómo forzar la caducidad de la sesión en ensayo | PA-HU003-01, PA-HU006-01 | HU-003, HU-006 y HU-004 |
 | Cómo invalidar una sesión en ensayo | PA-HU003-02 | HU-003; también la necesitan ACC-INV-002 (HU-006) y HU-004 |
 | Qué pantalla o función está restringida a un rol distinto de usuario | PA-HU002-04, PA-HU003-04 | HU-002, HU-003; también la usan ACC-INV-004 (HU-006) y ACC-PNE-004 (HU-009) |
 | Acceso de solo lectura a la base y a los registros de ensayo | PA-HU001-05, PA-HU002-05 | HU-001, HU-002; también lo usan ACC-PNE-005 (HU-009), HU-006 (RNF-002) y HU-004 |
@@ -108,4 +122,4 @@ Se llevan al PO como una sola pregunta; la respuesta se aplica a todas las HU de
 
 ## Nota sobre HU-004
 
-HU-004 Consultar el perfil (responsable: Maicol Andrés Ospina) no tiene `1.1_Analisis_de_la_HU.md`, rama ni PR, por lo que no tiene preguntas registradas en esta acta. Queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)). Varias HU la usan como apoyo (Perfil como pantalla protegida y para leer la caducidad), así que las preguntas de caducidad, invalidación y lectura de la base también la afectan.
+HU-004 Consultar el perfil (responsable: Maicol Andrés Ospina) entregó su análisis el 03/12/2026 en la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15), que sigue abierta. Sus 7 preguntas quedan arriba como `PA-HU004-01` a `07`. Si la PR cambia antes de fusionarse, esta sección se actualiza con su versión final. Varias HU la usan como apoyo (Perfil como pantalla protegida y para leer la caducidad), así que las preguntas de caducidad, invalidación y lectura de la base también la afectan.

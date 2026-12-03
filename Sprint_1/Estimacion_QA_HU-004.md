@@ -7,9 +7,9 @@
 | Campo | Valor |
 |---|---|
 | HU | HU-004 Consultar el perfil |
-| Responsable | Maicol Andrés Ospina (@MaicollR33) |
+| Responsable | Maicol Andrés Ospina (@MaicolIR33) |
 | Issue | [#4](https://github.com/EmmanuelVilla12/System-devices-qa/issues/4) |
-| Banco | Sin carpeta ni PR (no diseñada) |
+| Banco | Entregado el 03/12/2026 en la [PR #15](https://github.com/EmmanuelVilla12/System-devices-qa/pull/15), sin fusionar (al estimar no existía) |
 
 ## Tamaño usado para estimar
 
@@ -37,4 +37,6 @@
 
 Cada tarea se redondea al cuarto de hora más cercano.
 
-HU-004 se estima igual que las demás para que el equipo conozca su tamaño, aunque no esté diseñada. No se marca como hecha y queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)).
+HU-004 se estimó igual que las demás para que el equipo conociera su tamaño antes de tener banco. No se marca como hecha y queda en el Product Backlog ([Alcance](../00_Organizacion/Alcance_de_pruebas.md)).
+
+**Tamaño real del banco entregado (PR #15):** 6 CA · 10 escenarios · 10 casos · 10 scripts · 7 preguntas al PO. La estimación se deja como se planificó; con el tamaño real, la misma fórmula da 5,25 h.
